@@ -1,0 +1,16 @@
+name: cartmavo-coupons
+type: remote
+meta:
+  category: ecommerce
+  tags:
+    - ecommerce
+    - shopping
+    - coupons
+    - remote
+about:
+  title: CartMavo Coupons
+  description: Find coupon codes for US online stores with the date each code was last tried at the store's checkout. Look up codes by store name or product URL, check a code you already have, pick a code for a cart total, and compare stores. No account or API key needed.
+  icon: https://mcp.cartmavo.com/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.cartmavo.com/mcp
